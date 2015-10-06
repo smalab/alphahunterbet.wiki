@@ -12,4 +12,4 @@ https://docs.google.com/presentation/d/14zIHak9XGZAN1rwpaUWRmC2LiZ_8m0HEfqSo03Tq
 
 ## 処理系の整理
 
-* 敵との衝突
+* [Playerとオブジェクト衝突時の処理](https://github.com/smalab/alphahunterbet/wiki/%E6%95%B5%E3%81%A8%E3%81%AE%E8%A1%9D%E7%AA%81)
