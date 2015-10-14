@@ -14,6 +14,13 @@ https://docs.google.com/presentation/d/14zIHak9XGZAN1rwpaUWRmC2LiZ_8m0HEfqSo03Tq
 
 ### 継続的インテグレーション (CI)  
 
+AlphaHunterBetのbuildブランチのルートディレクトリにあるプロジェクトは、Unity Cloud Buildによって自動ビルドされる。
+ビルド結果はoitsmalab@gmail.comにリンクとして送られるので、iPadでリンクを開いて、リンク先のサイトからダウンロードすることで、実機にインストールできる。
+
+### プロジェクトの粗結合化
+
+
+
 
 ## 処理系の整理
 
