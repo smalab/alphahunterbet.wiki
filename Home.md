@@ -10,6 +10,11 @@ CATなら、C,A,Tの順に集める
 
 https://docs.google.com/presentation/d/14zIHak9XGZAN1rwpaUWRmC2LiZ_8m0HEfqSo03Tqeig/edit?usp=sharing
 
+## プロジェクトの整理
+
+### 継続的インテグレーション (CI)  
+
+
 ## 処理系の整理
 
 * [Playerとオブジェクト衝突時の処理](https://github.com/smalab/alphahunterbet/wiki/%E6%95%B5%E3%81%A8%E3%81%AE%E8%A1%9D%E7%AA%81)
