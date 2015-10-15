@@ -21,13 +21,13 @@ AlphaHunterBetのbuildブランチのルートディレクトリにあるプロ�
 
 多くの人が一つのアプリを作るので、ほかの人の作業が完成していなくても、とりあえず動作するよう、お互いのプロジェクトの依存関係を最小限にする。
 
+[詳細説明](https://github.com/smalab/alphahunterbet/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E7%96%8E%E7%B5%90%E5%90%88%E5%8C%96)
+
 ### パッケージ構成
 
 * BossRocketPrefabs ボス、ロケット(自機）のプレハブ
 * SceneManager　シーン管理用のプレハブ
 * 
-[詳細説明](https://github.com/smalab/alphahunterbet/wiki/%E3%83%97%E3%83%AD%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E7%96%8E%E7%B5%90%E5%90%88%E5%8C%96)
-
 
 
 ## 処理系の整理
