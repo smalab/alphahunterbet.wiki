@@ -27,7 +27,7 @@ AlphaHunterBetのbuildブランチのルートディレクトリにあるプロ�
 
 * BossRocketPrefabs ボス、ロケット(自機）のプレハブ
 * SceneManager　シーン管理用のプレハブ
-* 
+* Alphabet アルファベットのプレハブ、関連するファイル
 
 
 ## 処理系の整理
