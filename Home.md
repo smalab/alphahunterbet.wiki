@@ -28,7 +28,13 @@ AlphaHunterBetのbuildブランチのルートディレクトリにあるプロ�
 * BossRocketPrefabs ボス、ロケット(自機）のプレハブ
 * SceneManager　シーン管理用のプレハブ
 * Alphabet アルファベットのプレハブ、関連するファイル
-
+* PlayerView  
+    自機の表示。Sprite Renderer, Rigidbody 2D, 自機のスプライト表示に関するAnimator（PlayerViewでコントロール）  
+    通常の動きのステートはMovePlayerInNormal　
+    参照解決はPlayerViewBuilder。IPlayerInputへの参照はIUnifiedでpublicにして定義。Containerに注意。ResultでInterfaceを参照。パッケージではMock（MockIUserInput)をアタッチしている。
+    
+    
+    
 
 ## 処理系の整理
 
