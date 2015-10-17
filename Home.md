@@ -37,7 +37,9 @@ AlphaHunterBetのbuildブランチのルートディレクトリにあるプロ�
 * SoundManager
     静的なSoundManagerScriptを作り、SoundPlayerで指定した組み合わせで文字列を指定し、AudioClipを取得する。
     SoundManagerScriptに保存されている参照をつかって、AudioSourceから音を出せる。
-    
+* EasyTouchControl
+    タッチコントロールのための外部アセット
+
     
     
 
