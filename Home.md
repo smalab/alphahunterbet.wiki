@@ -32,6 +32,8 @@ AlphaHunterBetのbuildブランチのルートディレクトリにあるプロ�
     自機の表示。Sprite Renderer, Rigidbody 2D, 自機のスプライト表示に関するAnimator（PlayerViewでコントロール）  
     通常の動きのステートはMovePlayerInNormal　
     参照解決はPlayerViewBuilder。IPlayerInputへの参照はIUnifiedでpublicにして定義。Containerに注意。ResultでInterfaceを参照。パッケージではMock（MockIUserInput)をアタッチしている。
+* ParticleSystem
+  主にプレイヤー側のグラフィカルな効果を集めたもの
     
     
     
