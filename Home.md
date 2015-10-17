@@ -34,6 +34,9 @@ AlphaHunterBetのbuildブランチのルートディレクトリにあるプロ�
     参照解決はPlayerViewBuilder。IPlayerInputへの参照はIUnifiedでpublicにして定義。Containerに注意。ResultでInterfaceを参照。パッケージではMock（MockIUserInput)をアタッチしている。
 * ParticleSystem
   主にプレイヤー側のグラフィカルな効果を集めたもの
+* SoundManager
+    静的なSoundManagerScriptを作り、SoundPlayerで指定した組み合わせで文字列を指定し、AudioClipを取得する。
+    SoundManagerScriptに保存されている参照をつかって、AudioSourceから音を出せる。
     
     
     
