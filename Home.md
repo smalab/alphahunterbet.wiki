@@ -39,7 +39,9 @@ AlphaHunterBetのbuildブランチのルートディレクトリにあるプロ�
     SoundManagerScriptに保存されている参照をつかって、AudioSourceから音を出せる。
 * EasyTouchControl
     タッチコントロールのための外部アセット
-
+* PlayerCollision
+    Playerの子ライダーに衝突した際、ICollisionObservableからICollisionObserverに通知する。
+    
     
     
 
